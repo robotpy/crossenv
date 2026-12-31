@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.6.3] - 2026-12-31
+
+### Added
+- CPython 3.15 stable ABI support, namely abi3t (free-threaded Python). (#165)
+
 ## [1.6.2] - 2026-10-19
 
 ### Fixed
